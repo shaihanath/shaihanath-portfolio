@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaihanath Khadheeja — Cloud Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Shaihanath Khadheeja, Cloud Engineer specializing in AWS, Microsoft Azure, Terraform IaC, Linux/Windows Administration, and SaaS Migrations.">
+  
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement / Status Bar -->
+  <div class="top-banner">
+    <div class="container banner-content">
+      <span class="status-dot pulse"></span>
+      <span>Open for Cloud Engineer & DevOps Opportunities | AWS & Azure Infrastructure</span>
+      <a href="#contact" class="banner-link">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <span class="brand-title">CLOUD ENGINEER</span>
+        <span class="brand-sub">Shaihanath Khadheeja</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-theme-toggle" id="theme-toggle" title="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="btn-terminal" id="open-cli-btn" title="Open Interactive Cloud CLI">
+          <i class="fa-solid fa-terminal"></i> Terminal
+        </button>
+        <button class="btn-resume" id="open-resume-btn">
+          Résumé <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section class="hero-section" id="about">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="section-tag">01 — ABOUT ME</div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Shaihanath Khadheeja</span>.<br>
+            Architecting Scalable Cloud Infrastructure.
+          </h1>
+          <p class="hero-description">
+            Cloud Engineer with hands-on experience supporting and maintaining infrastructure across <strong>AWS</strong> and <strong>Microsoft Azure</strong>. Skilled in Linux and Windows server administration, infrastructure automation using <strong>Terraform</strong>, <strong>PowerShell</strong> and <strong>Bash scripting</strong>, and web server configuration with SSL/TLS. Experienced in Microsoft 365 and Google Workspace administration.
+          </p>
+
+          <div class="hero-badges">
+            <div class="badge-item"><i class="fa-brands fa-aws"></i> AWS Cloud</div>
+            <div class="badge-item"><i class="fa-brands fa-microsoft"></i> MS Azure</div>
+            <div class="badge-item"><i class="fa-solid fa-cubes"></i> Terraform IaC</div>
+            <div class="badge-item"><i class="fa-brands fa-linux"></i> Linux & Windows</div>
+            <div class="badge-item"><i class="fa-solid fa-cloud-arrow-up"></i> SaaS Migrations</div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Cloud Projects <i class="fa-solid fa-arrow-down"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Contact Me <i class="fa-solid fa-envelope"></i>
+            </a>
+            <button class="btn btn-outline" id="copy-email-hero">
+              <i class="fa-solid fa-copy"></i> shaihanath2412@gmail.com
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="cloud-card-header">
+            <div class="window-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="window-title">cloud-stack.tf — Active Deployment</span>
+          </div>
+          <div class="cloud-card-body">
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <span class="metric-val">AWS & Azure</span>
+                <span class="metric-label">Cloud Platforms</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val">100%</span>
+                <span class="metric-label">IaC Provisioning</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val">SSL / TLS</span>
+                <span class="metric-label">Web Security</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val">M365 & GSuite</span>
+                <span class="metric-label">Data Migrations</span>
+              </div>
+            </div>
+
+            <div class="mini-terminal-preview">
+              <div class="code-line"><span class="cmd">$</span> terraform plan</div>
+              <div class="code-line success">Plan: 4 to add, 0 to change, 0 to destroy.</div>
+              <div class="code-line"><span class="cmd">$</span> aws s3 ls s3://prod-static-website</div>
+              <div class="code-line info">2026-03-15 10:24:11 index.html (200 OK HTTPS)</div>
+              <div class="code-line prompt-line">
+                <span class="cmd">$</span> <span class="typing-cursor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Technologies Section (02 - TOOLKIT) -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-tag">02 — TOOLKIT</div>
+        <h2 class="section-heading">Skills & technologies</h2>
+        <p class="section-subtext">Comprehensive breakdown of technical capabilities across cloud infrastructure, automation, security, and systems management.</p>
+
+        <div class="skills-grid">
+          <!-- Card 1: Cloud Platforms -->
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3 class="skill-title">Cloud Platforms</h3>
+            <p class="skill-desc">
+              AWS (EC2, S3, IAM, Route 53, RDS) and Microsoft Azure (Virtual Machines, Storage Accounts, Azure AD).
+            </p>
+            <div class="skill-tags">
+              <span class="tag">AWS EC2</span>
+              <span class="tag">AWS S3</span>
+              <span class="tag">Route 53</span>
+              <span class="tag">AWS RDS</span>
+              <span class="tag">Azure VMs</span>
+              <span class="tag">Azure AD</span>
+            </div>
+          </div>
+
+          <!-- Card 2: IaC & Automation -->
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-code-branch"></i></div>
+            <h3 class="skill-title">IaC & Automation</h3>
+            <p class="skill-desc">
+              Terraform for repeatable provisioning, plus Bash and PowerShell scripting for routine operations.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">Terraform</span>
+              <span class="tag">Bash Scripting</span>
+              <span class="tag">PowerShell</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Infrastructure as Code</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Security & Networking -->
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 class="skill-title">Security & Networking</h3>
+            <p class="skill-desc">
+              VPC, subnets, security groups, DNS, TCP/IP, SSL/TLS, firewalls and IAM access control.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">VPC & Subnets</span>
+              <span class="tag">Security Groups</span>
+              <span class="tag">DNS & TCP/IP</span>
+              <span class="tag">SSL/TLS Certificates</span>
+              <span class="tag">IAM Access Control</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Systems & Web Servers -->
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+            <h3 class="skill-title">Systems & Web Servers</h3>
+            <p class="skill-desc">
+              Linux (Ubuntu) and Windows Server administration with Apache, Nginx and IIS hosting.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">Linux (Ubuntu)</span>
+              <span class="tag">Windows Server</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">Apache</span>
+              <span class="tag">IIS</span>
+              <span class="tag">VirtualBox</span>
+            </div>
+          </div>
+
+          <!-- Card 5: SaaS Administration -->
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 class="skill-title">SaaS Administration</h3>
+            <p class="skill-desc">
+              Microsoft 365 and Google Workspace — users, licensing, Azure AD and Intune device enrolment.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">Microsoft 365</span>
+              <span class="tag">Google Workspace</span>
+              <span class="tag">MS Intune</span>
+              <span class="tag">Bi-directional Migration</span>
+              <span class="tag">User & License Mgmt</span>
+            </div>
+          </div>
+
+          <!-- Card 6: Professional -->
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-user-check"></i></div>
+            <h3 class="skill-title">Professional</h3>
+            <p class="skill-desc">
+              Technical documentation, problem solving, team collaboration and adaptability.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">Technical Docs</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Team Collaboration</span>
+              <span class="tag">Adaptability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section (03 - EXPERIENCE) -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <div class="section-tag">03 — EXPERIENCE</div>
+        <h2 class="section-heading">Work Experience</h2>
+
+        <div class="timeline-container">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="role-title">Cloud Support Associate Intern</h3>
+                <h4 class="company-name"><i class="fa-solid fa-building"></i> Febno Technologies</h4>
+              </div>
+              <div class="period-badge">
+                <i class="fa-regular fa-calendar"></i> 11/2025 – 03/2026 | Kozhikode, Kerala
+              </div>
+            </div>
+
+            <ul class="experience-list">
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Deployed and managed AWS and Azure infrastructure, including EC2 instances and VMs, across Linux/Windows environments.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Provisioned infrastructure with Terraform, automated operational tasks via Bash and PowerShell scripting.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Configured, hosted, and managed websites on Apache, Nginx and IIS, including SSL/TLS setup and domain management.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Hosted static sites on AWS S3 and Azure Blob Storage with secure bucket policies and custom endpoints.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Managed Microsoft 365 — user accounts, licensing, Azure AD directory and device enrollment via Intune.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Completed bi-directional email and data migrations between Microsoft 365 and Google Workspace, handling contacts, calendars, and email data throughout.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Explored containerization and orchestration with Docker and Kubernetes for microservices.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Configured website hosting and server infrastructure on Oracle VirtualBox virtual machines.</span>
+              </li>
+            </ul>
+
+            <div class="tech-stack-used">
+              <span class="stack-label">Tech Used:</span>
+              <span class="pill">AWS</span>
+              <span class="pill">Azure</span>
+              <span class="pill">Terraform</span>
+              <span class="pill">Linux</span>
+              <span class="pill">Windows Server</span>
+              <span class="pill">Nginx / Apache / IIS</span>
+              <span class="pill">M365 & Intune</span>
+              <span class="pill">Google Workspace</span>
+              <span class="pill">Docker & K8s</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (04 - PROJECTS) -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-tag">04 — PROJECTS</div>
+        <h2 class="section-heading">Featured Cloud Projects</h2>
+        <p class="section-subtext">Real-world multi-cloud deployments, IaC automation, serverless hosting, and enterprise SaaS migrations.</p>
+
+        <!-- Project Filter Buttons -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="multi-cloud">Multi-Cloud</button>
+          <button class="filter-btn" data-filter="iac">IaC & Terraform</button>
+          <button class="filter-btn" data-filter="serverless">Serverless</button>
+          <button class="filter-btn" data-filter="migration">SaaS Migration</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card" data-category="multi-cloud">
+            <div class="project-header">
+              <span class="project-num">PROJ — 01</span>
+              <span class="project-category-badge">Multi-Cloud</span>
+            </div>
+            <h3 class="project-title">Multi-Cloud Web Application Deployment</h3>
+            <p class="project-desc">
+              Deployed a database-driven web application across AWS and Azure production servers (Linux & Windows), configuring HTTPS, secure DB (MySQL) connections, and scalable hosting architecture.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-lock"></i> SSL/TLS HTTPS Enforcement</div>
+              <div class="highlight-item"><i class="fa-solid fa-database"></i> MySQL Secure DB Connection</div>
+              <div class="highlight-item"><i class="fa-solid fa-network-wired"></i> Cross-Cloud Load Balancing</div>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">AWS</span>
+                <span class="tag">Azure</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Linux / Windows</span>
+                <span class="tag">HTTPS</span>
+              </div>
+              <button class="btn-project-modal" data-project="1">
+                Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="serverless">
+            <div class="project-header">
+              <span class="project-num">PROJ — 02</span>
+              <span class="project-category-badge">Serverless & Storage</span>
+            </div>
+            <h3 class="project-title">Serverless Static Website Hosting (AWS S3 & Azure Blob)</h3>
+            <p class="project-desc">
+              Implemented static website hosting on AWS S3 and Azure Storage, including storage/bucket creation, access control configuration, and public website endpoint setup.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-shield"></i> Bucket Policies & CORS</div>
+              <div class="highlight-item"><i class="fa-solid fa-globe"></i> Custom Domain & DNS Mapping</div>
+              <div class="highlight-item"><i class="fa-solid fa-bolt"></i> High Availability & Low Latency</div>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">AWS S3</span>
+                <span class="tag">Azure Blob</span>
+                <span class="tag">Route 53</span>
+                <span class="tag">IAM Policies</span>
+              </div>
+              <button class="btn-project-modal" data-project="2">
+                Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="iac">
+            <div class="project-header">
+              <span class="project-num">PROJ — 03</span>
+              <span class="project-category-badge">IaC & Automation</span>
+            </div>
+            <h3 class="project-title">Infrastructure Provisioning with Terraform</h3>
+            <p class="project-desc">
+              Wrote Terraform configuration files from scratch to provision AWS EC2 instances and Azure VMs, then verified deployed resources against configuration state.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-file-code"></i> Modular HCL Scripts</div>
+              <div class="highlight-item"><i class="fa-solid fa-arrows-rotate"></i> Automated State Validation</div>
+              <div class="highlight-item"><i class="fa-solid fa-key"></i> Key Pair & Security Group Config</div>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Terraform</span>
+                <span class="tag">AWS EC2</span>
+                <span class="tag">Azure VM</span>
+                <span class="tag">Bash</span>
+              </div>
+              <button class="btn-project-modal" data-project="3">
+                Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card" data-category="migration">
+            <div class="project-header">
+              <span class="project-num">PROJ — 04</span>
+              <span class="project-category-badge">SaaS Migration</span>
+            </div>
+            <h3 class="project-title">SaaS Email & Data Migration (M365 to Google Workspace)</h3>
+            <p class="project-desc">
+              Migrated users, emails, contacts, calendars, and drive files from Microsoft 365 to Google Workspace. Ensured data integrity, zero downtime, and seamless user transition.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-arrows-split-up-and-left"></i> Bi-Directional Synchronization</div>
+              <div class="highlight-item"><i class="fa-solid fa-address-book"></i> Contacts & Calendar Preserved</div>
+              <div class="highlight-item"><i class="fa-solid fa-user-shield"></i> Azure AD / Workspace IAM</div>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Microsoft 365</span>
+                <span class="tag">Google Workspace</span>
+                <span class="tag">Azure AD</span>
+                <span class="tag">Data Integrity</span>
+              </div>
+              <button class="btn-project-modal" data-project="4">
+                Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section (05 - EDUCATION) -->
+    <section class="education-section" id="education">
+      <div class="container">
+        <div class="section-tag">05 — EDUCATION</div>
+        <h2 class="section-heading">Education & Qualifications</h2>
+
+        <div class="education-grid">
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-content">
+              <span class="edu-date">08/2025 – 11/2025 | Kozhikode, Kerala</span>
+              <h3 class="edu-title">Skill Diploma in Cloud Computing</h3>
+              <h4 class="edu-inst">TechnoDot Academy</h4>
+              <p class="edu-desc">
+                Intensive hands-on program covering Cloud Architecture (AWS & Azure), System Administration, Infrastructure as Code, Security, and Containerization.
+              </p>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+            <div class="edu-content">
+              <span class="edu-date">07/2022 – 03/2025 | Malappuram, Kerala</span>
+              <h3 class="edu-title">BSc Mathematics</h3>
+              <h4 class="edu-inst">University of Calicut</h4>
+              <p class="edu-desc">
+                Strong mathematical, logic, probability, and analytical foundation applying computational problem-solving principles to cloud computing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (06 - CONTACT) -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-tag">06 — GET IN TOUCH</div>
+        <h2 class="section-heading">Let's Connect</h2>
+        <p class="section-subtext">Looking for a Cloud Engineer, Cloud Support Specialist, or Infrastructure Engineer? Feel free to reach out!</p>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="info-label">Email Address</span>
+                <a href="mailto:shaihanath2412@gmail.com" class="info-val">shaihanath2412@gmail.com</a>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" title="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="info-label">Phone Number</span>
+                <a href="tel:9074886271" class="info-val">+91 9074886271</a>
+              </div>
+              <button class="copy-btn" id="copy-phone-btn" title="Copy Phone">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-val">Kerala, India</span>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div>
+                <span class="info-label">Professional Network</span>
+                <span class="info-val">LinkedIn Profile</span>
+              </div>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="copy-btn" title="Visit LinkedIn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-card">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="John Doe">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required placeholder="john@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" required placeholder="Cloud Engineering Inquiry">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" required placeholder="Hello Shaihanath, I'd like to discuss an opportunity..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <p class="footer-title">SHAIHANATH KHADHEEJA</p>
+        <p class="footer-sub">Cloud Engineer • AWS & Azure Specialist</p>
+      </div>
+      <p class="copyright">
+        © 2026 Shaihanath Khadheeja. Designed & Built for Cloud Excellence.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive Terminal Modal -->
+  <div class="modal-overlay" id="cli-modal">
+    <div class="modal-box terminal-modal-box">
+      <div class="terminal-modal-header">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <span class="terminal-title"><i class="fa-solid fa-terminal"></i> shaihanath-cloud-cli v1.0.4</span>
+        <button class="modal-close" id="close-cli-btn">&times;</button>
+      </div>
+      <div class="terminal-modal-body">
+        <div id="cli-output">
+          <div class="cli-row text-muted">Welcome to Shaihanath's Interactive Cloud Terminal!</div>
+          <div class="cli-row text-muted">Type <span class="highlight-cmd">'help'</span> to see available commands or click quick action buttons below.</div>
+          <br>
+        </div>
+
+        <div class="cli-input-wrapper">
+          <span class="cli-prompt">cloud-admin@shaihanath:~$</span>
+          <input type="text" id="cli-input" placeholder="type command (e.g. terraform, aws, azure, bio)..." autofocus>
+        </div>
+
+        <div class="cli-quick-btns">
+          <button class="quick-cmd-btn" data-cmd="terraform plan">terraform plan</button>
+          <button class="quick-cmd-btn" data-cmd="aws status">aws status</button>
+          <button class="quick-cmd-btn" data-cmd="azure status">azure status</button>
+          <button class="quick-cmd-btn" data-cmd="migration stats">migration stats</button>
+          <button class="quick-cmd-btn" data-cmd="skills">skills</button>
+          <button class="quick-cmd-btn" data-cmd="clear">clear</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal-box resume-modal-box">
+      <div class="resume-modal-header">
+        <h3>Shaihanath Khadheeja — Résumé</h3>
+        <div>
+          <button class="btn btn-primary btn-sm" id="print-resume-btn">
+            <i class="fa-solid fa-print"></i> Print / Save PDF
+          </button>
+          <button class="modal-close" id="close-resume-btn">&times;</button>
+        </div>
+      </div>
+      <div class="resume-modal-body" id="printable-resume">
+        <div class="cv-paper">
+          <h1 class="cv-name">SHAIHANATH KHADHEEJA</h1>
+          <h2 class="cv-role">Cloud Engineer</h2>
+          <p class="cv-contact">
+            shaihanath2412@gmail.com | 9074886271 | Kerala, India | LinkedIn
+          </p>
+          <hr class="cv-hr">
+
+          <h3 class="cv-section-title">CAREER PROFILE</h3>
+          <p class="cv-text">
+            Cloud Engineer with hands-on experience supporting and maintaining infrastructure across AWS and Microsoft Azure. Skilled in Linux and Windows server administration, infrastructure automation using Terraform, PowerShell and bash scripting, and web server configuration with SSL/TLS. Experienced in Microsoft 365 and Google Workspace administration, with a strong foundation in networking, security, and system documentation.
+          </p>
+
+          <h3 class="cv-section-title">TECHNICAL SKILLS</h3>
+          <ul class="cv-bullets">
+            <li><strong>Cloud Platforms:</strong> AWS (EC2, S3, IAM, Route 53, RDS), Microsoft Azure (VMs, Storage Account, Azure AD)</li>
+            <li><strong>IaC & Automation:</strong> Terraform, Bash scripting, PowerShell</li>
+            <li><strong>Security & Networking:</strong> VPC, Subnets, Security Groups, DNS, TCP/IP, SSL/TLS, Firewalls, IAM access control</li>
+            <li><strong>Operating Systems & Web Server:</strong> Linux (Ubuntu), Windows Server, Apache, Nginx, IIS</li>
+            <li><strong>SaaS & Productivity:</strong> Microsoft 365, Google Workspace</li>
+          </ul>
+
+          <h3 class="cv-section-title">WORK EXPERIENCE</h3>
+          <div class="cv-job">
+            <div class="cv-job-head">
+              <strong>Cloud Support Associate Intern, Febno Technologies</strong>
+              <span>11/2025 – 03/2026 | Kozhikode, Kerala</span>
+            </div>
+            <ul class="cv-bullets">
+              <li>Deployed and managed AWS and Azure infrastructure, including EC2 instances and VMs, across Linux/Windows environments</li>
+              <li>Provisioned infrastructure with Terraform, automated tasks via Bash and PowerShell</li>
+              <li>Configured, hosted, and managed websites on Apache, Nginx and IIS, including SSL/TLS setup and domain management</li>
+              <li>Hosted static sites on AWS S3 and Azure Blob Storage with secure bucket policies</li>
+              <li>Managed Microsoft 365 — user accounts, licensing, Azure AD and device enrolled via Intune</li>
+              <li>Completed bi-directional email and data migrations between Microsoft 365 and Google Workspace, handling contacts, calendars, and email data throughout</li>
+              <li>Explored containerization and orchestration with Docker and Kubernetes</li>
+              <li>Configured website hosting and server infrastructure on Oracle VirtualBox virtual machines</li>
+            </ul>
+          </div>
+
+          <h3 class="cv-section-title">EDUCATION</h3>
+          <ul class="cv-bullets">
+            <li><strong>Skill Diploma in Cloud Computing</strong>, TechnoDot Academy (08/2025 – 11/2025 | Kozhikode, Kerala)</li>
+            <li><strong>Bsc Mathematics</strong>, University of Calicut (07/2022 – 03/2025 | Malappuram, Kerala)</li>
+          </ul>
+
+          <h3 class="cv-section-title">PROJECTS</h3>
+          <ul class="cv-bullets">
+            <li><strong>Multi-Cloud Web Application Deployment Project:</strong> Deployed a database-driven web application across AWS and Azure production servers (Linux & Windows), configuring HTTPS, secure DB(MySQL) connections, and scalable hosting architecture.</li>
+            <li><strong>Serverless Static Website Hosting (AWS S3 & Azure Blob):</strong> Implemented static website hosting on AWS S3 and Azure Storage, including storage/bucket creation, access control configuration, and public website endpoint setup.</li>
+            <li><strong>Infrastructure Provisioning with Terraform:</strong> Wrote Terraform configuration files from scratch to provision AWS EC2 instances and Azure VMs, then verified deployed resources against the configuration.</li>
+            <li><strong>SaaS Email & Data Migration Project (M365 to Google Workspace):</strong> Migrated users, emails and files from Microsoft 365 to Google Workspace. Ensured data transfer was completed successfully.</li>
+          </ul>
+
+          <h3 class="cv-section-title">SOFT SKILLS</h3>
+          <p class="cv-text">Team Collaboration • Problem Solving • Adaptability • Technical Documentation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
